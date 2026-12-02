@@ -3,6 +3,15 @@
 > [!warning]
 > I drink paint
 
+Dear Interviewer,
+I just realised this was what you meant when you said "paint"
+
+its just a joke i don't actually drink or sniff paint i swear...
+
+hope this didn't hurt my chances...
+
+haha...
+
 ### 🧭 Sniff paint w me:
 - 📝 [Blog](https://www.kainoaho.com)
 - 🧠 [PKM](https://pkm.kainoaho.com)
