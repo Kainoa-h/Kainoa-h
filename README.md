@@ -12,6 +12,9 @@ its just a joke i don't actually drink or sniff paint i swear...
 
 hope this didn't hurt my chances...
 
+I actually really do want this opportunity 
+
+
 haha...
 
 ### 🧭 Sniff paint w me:
